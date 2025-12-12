@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Maze
+comment1.params=rows\ cols\ level
+comment1.target=Maze(int,\ int,\ int)
+comment10.params=
+comment10.target=boolean\ allDotsEaten()
+comment11.params=g\ cellSize\ offsetX\ offsetY
+comment11.target=void\ draw(java.awt.Graphics2D,\ int,\ int,\ int)
+comment2.params=level
+comment2.target=void\ generateMaze(int)
+comment3.params=
+comment3.target=void\ generateLevel1()
+comment4.params=
+comment4.target=void\ generateLevel2()
+comment5.params=
+comment5.target=void\ generateLevel3()
+comment6.params=layout
+comment6.target=void\ parseLayout(java.lang.String[])
+comment7.params=row\ col
+comment7.target=boolean\ isWall(int,\ int)
+comment8.params=x\ y
+comment8.target=boolean\ eatDot(double,\ double)
+comment9.params=x\ y
+comment9.target=boolean\ eatPowerPellet(double,\ double)
+numComments=12

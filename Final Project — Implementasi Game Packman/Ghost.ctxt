@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Ghost
+comment1.params=row\ col\ color\ speedMultiplier
+comment1.target=Ghost(int,\ int,\ java.awt.Color,\ double)
+comment2.params=scared
+comment2.target=void\ setScared(boolean)
+comment3.params=
+comment3.target=boolean\ isScared()
+comment4.params=g\ cellSize\ offsetX\ offsetY
+comment4.target=void\ draw(java.awt.Graphics2D,\ int,\ int,\ int)
+comment5.params=
+comment5.target=void\ reset()
+comment6.params=
+comment6.target=double\ getX()
+comment7.params=
+comment7.target=double\ getY()
+numComments=8
