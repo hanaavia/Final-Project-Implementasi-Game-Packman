@@ -1,5 +1,13 @@
 # Final-Project-Implementasi-Game-Packman
 
+Anggota Kelompok 10 :
+
+- Via Hana Nurma Putri / 5025241048
+
+- Erica Triana Widyastuti / 5025241169
+
+- Rahma Sakinah / 5025241222
+
 Pada Final Project ini, kelompok kami membagikan proses pembuatan game Pacman Classic Edition menggunakan Java Swing. Project ini terdiri dari beberapa kelas seperti GamePanel, Pacman, Ghost, dan Maze yang saling bekerja sama untuk membentuk gameplay penuh — mulai dari pergerakan karakter, AI musuh, sistem level, collision detection, scoring, hingga tampilan UI.
 
 Program dibentuk dari beberapa bagian utama :
